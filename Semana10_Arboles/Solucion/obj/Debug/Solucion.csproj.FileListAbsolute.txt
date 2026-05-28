@@ -1,0 +1,9 @@
+C:\Users\UCC20412\Desktop\Semana10_Arboles\Solucion\bin\Debug\Solucion.exe
+C:\Users\UCC20412\Desktop\Semana10_Arboles\Solucion\bin\Debug\Solucion.pdb
+C:\Users\UCC20412\Desktop\Semana10_Arboles\Solucion\bin\Debug\Clases.dll
+C:\Users\UCC20412\Desktop\Semana10_Arboles\Solucion\bin\Debug\Clases.pdb
+C:\Users\UCC20412\Desktop\Semana10_Arboles\Solucion\obj\Debug\Solucion.csproj.AssemblyReference.cache
+C:\Users\UCC20412\Desktop\Semana10_Arboles\Solucion\obj\Debug\Solucion.csproj.CoreCompileInputs.cache
+C:\Users\UCC20412\Desktop\Semana10_Arboles\Solucion\obj\Debug\Solucion.csproj.Up2Date
+C:\Users\UCC20412\Desktop\Semana10_Arboles\Solucion\obj\Debug\Solucion.exe
+C:\Users\UCC20412\Desktop\Semana10_Arboles\Solucion\obj\Debug\Solucion.pdb
